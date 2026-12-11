@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/daniel-garcia-costa-471580202/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://daniel-garcia-costa.github.io/brasileirao/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-E0B52A?style=for-the-badge&logo=githubpages&logoColor=0C3A42" alt="Portfólio"></a>
+  <a href="https://daniel-garcia-costa.github.io/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-E0B52A?style=for-the-badge&logo=githubpages&logoColor=0C3A42" alt="Portfólio"></a>
   <a href="https://daniel-garcia-costa.github.io/brasileirao/app.html"><img src="https://img.shields.io/badge/Abrir%20o%20app-0C3A42?style=for-the-badge&logo=googlechrome&logoColor=E0B52A" alt="Abrir o app"></a>
 </p>
 
@@ -129,7 +129,7 @@ Três temporadas do Campeonato Brasileiro (2024, 2025 e 2026) em um modelo que s
 
 <p>
   <a href="https://www.linkedin.com/in/daniel-garcia-costa-471580202/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://daniel-garcia-costa.github.io/brasileirao/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-E0B52A?style=for-the-badge&logo=githubpages&logoColor=0C3A42" alt="Portfólio"></a>
+  <a href="https://daniel-garcia-costa.github.io/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-E0B52A?style=for-the-badge&logo=githubpages&logoColor=0C3A42" alt="Portfólio"></a>
 </p>
 
 ---
